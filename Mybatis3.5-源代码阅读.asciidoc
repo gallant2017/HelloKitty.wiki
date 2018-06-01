@@ -1,0 +1,4 @@
+
+1. github上下载mybatis源代码 https://github.com/mybatis/mybatis-3.git
+
+1. 以下mybatis的目录结构
